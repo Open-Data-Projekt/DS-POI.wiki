@@ -1,4 +1,4 @@
-Hier wird der Stand der Diskussion und Entscheidung dokumentiert.
-POI - Museen
-POI - Bauwerke
+Hier wird der Stand der Diskussion und Entscheidung dokumentiert.  
+POI - Museen  
+POI - Bauwerke  
 ....
